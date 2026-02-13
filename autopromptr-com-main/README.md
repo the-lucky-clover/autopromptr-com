@@ -71,3 +71,7 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+
+## Security Notes
+
+- **Playwright**: If running in CI environments where you control browser installations, set `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1` to avoid potential SSL verification issues during browser downloads. Ensure browsers are installed separately and securely.
